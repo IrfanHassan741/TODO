@@ -26,10 +26,10 @@ function foo() {
     localStorage.setItem("key",JSON.stringify(getInfo))
   }
    great()
-  //  input.value=""
-  //  age.value=""
-  //  email.value=""
-  //  phone.value=""
+   input.value=""
+   age.value=""
+   email.value=""
+   phone.value=""
    
 }
 
@@ -41,7 +41,7 @@ function great() {
    }
    for(var i=0;i<get.length;i++){
     card.innerHTML+=`  <div class="profile-card">
-    <img src="https://picsum.photos/${i+1}00/${i}00" alt="Profile Photo" class="avatar">
+    <img src="https://picsum.photos/${i+1}00/${i+5}00" alt="Profile Photo" class="avatar">
     <h2>${get[i].name}</h2>
     <p><strong>Age:</strong> ${get[i].age}</p>
     <p><strong>Email:</strong>${get[i].email}</p>
