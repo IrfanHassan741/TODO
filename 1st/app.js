@@ -26,10 +26,10 @@ function foo() {
     localStorage.setItem("key",JSON.stringify(getInfo))
   }
    great()
-   input.value=""
-   age.value=""
-   email.value=""
-   phone.value=""
+  //  input.value=""
+  //  age.value=""
+  //  email.value=""
+  //  phone.value=""
    
 }
 
@@ -40,14 +40,17 @@ function great() {
     return alert("Not Found!")
    }
    for(var i=0;i<get.length;i++){
-    card.innerHTML+=`<h1>Welcome ${get[i].name}</h1>
-    <p>Your ${get[i].age}-years old</p>
-    <p>${get[i].email}</p>
-    <p>${get[i].phone}</p>
-    `
+    card.innerHTML+=`  <div class="profile-card">
+    <img src="https://picsum.photos/${i+1}00/${i}00" alt="Profile Photo" class="avatar">
+    <h2>${get[i].name}</h2>
+    <p><strong>Age:</strong> ${get[i].age}</p>
+    <p><strong>Email:</strong>${get[i].email}</p>
+    <p><strong>Phone:</strong>${get[i].phone}</p>
+  </div>
+    `}
    }
   //  Delete() 
-}
+// }
 function Delete() {
   var get=JSON.parse(localStorage.getItem("key"))
   get=[]
